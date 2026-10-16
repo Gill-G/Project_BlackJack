@@ -1,0 +1,17 @@
+# Build output
+bin/
+build/
+dist/
+*.class
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# NetBeans
+nbproject/private/
+
+# OS junk
+.DS_Store
+__MACOSX/
