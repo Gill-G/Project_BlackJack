@@ -1,8 +1,6 @@
 # Project_BlackJack
 
-A console-based Blackjack game written in Java for SYST 17796 at Sheridan College.
-The project extends the professor's starter code (`Card`, `Player`, `Game`, `GroupOfCards`)
-in the `ca.sheridancollege.project` package.
+A console-based Blackjack game written in Java for SYST 17796.
 
 ## Team
 
