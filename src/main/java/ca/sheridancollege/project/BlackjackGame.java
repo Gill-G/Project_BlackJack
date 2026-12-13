@@ -134,7 +134,7 @@ public class BlackjackGame extends Game {
 		while (!hand.isFinished()) {
 
 			boolean canDouble = hand.canDoubleDown() && player.canAfford(hand.getBet());
-			boolean canSplit = hand.canSplit() && player.canAfford(hand.getBet());
+			boolean canSplit = false; // split not implemented(michelle's part)
 			String action = ui.promptAction(canDouble, canSplit);
 			if (action.equals("h")) {
 				hit(hand);
