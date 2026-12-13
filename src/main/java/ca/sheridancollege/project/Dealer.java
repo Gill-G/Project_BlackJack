@@ -3,7 +3,7 @@
  * This file is the dealer. it owns the deck and deals all the cards, keeps
  * its second card hidden until the players are done, then plays its own hand
  * by the house rule (keep hitting until it has 17 or more)
-* @author Abdul-Samad Ajibodu, December 2026
+ * @author Abdul-Samad Ajibodu, December 2026
  */
 package ca.sheridancollege.project;
 

@@ -3,7 +3,7 @@
  * everything the players see and type goes through this page. it asks the
  * questions, makes sure what they type is usable
  * and prints the table and the results.
-* @author Abdul-Samad Ajibodu, December 2026
+ * @author Abdul-Samad Ajibodu, December 2026
  */
 package ca.sheridancollege.project;
 
