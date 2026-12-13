@@ -2,6 +2,7 @@
  * Deck.java
  * the standard 52 card deck. it can fill itself back up with all 52 cards,
  * shuffle and deal cards off the top.
+ * @author Simon Jaramillo, December 2026
  */
 package ca.sheridancollege.project;
 

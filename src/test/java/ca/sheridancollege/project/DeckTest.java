@@ -1,6 +1,7 @@
 /*
  * DeckTest.java
  * simple tests for Deck
+ * @author Simon Jaramillo, December 2026
  */
 package ca.sheridancollege.project;
 

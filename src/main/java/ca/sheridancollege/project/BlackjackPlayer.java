@@ -2,7 +2,7 @@
  * BlackjackPlayer.java
  * a real person playing the game. they have a name (from Player), a coin balance,
  * and their hand(s) for the current round (they'd have two hands if they split).
-* @author Abdul-Samad Ajibodu, December 2026
+ * @author Abdul-Samad Ajibodu, December 2026
  */
 package ca.sheridancollege.project;
 

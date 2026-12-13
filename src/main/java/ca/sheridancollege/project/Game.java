@@ -2,6 +2,9 @@
  * Game.java
  * the base game class from the starter code. it holds the game's name and the
  * list of players. BlackjackGame extends this and fills in play() and declareWinner().
+ * @author dancye
+ * @author Paul Bonenfant Jan 2020
+ * @author Gurnoor Gill (modified), December 2026
  */
 package ca.sheridancollege.project;
 

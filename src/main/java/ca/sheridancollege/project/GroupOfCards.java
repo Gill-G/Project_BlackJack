@@ -2,6 +2,9 @@
  * GroupOfCards.java
  * any group of cards, from the starter code. Deck and Hand both extend this so
  * they share the same card list and shuffle method instead of writing their own.
+ * @author dancye
+ * @author Paul Bonenfant Jan 2020
+ * @author Gurnoor Gill (modified), December 2026
  */
 package ca.sheridancollege.project;
 

@@ -2,6 +2,7 @@
  * BlackjackCard.java
  * one playing card with a suit and a rank. this is the card we actually use in
  * the game, it extends the starter's abstract Card class.
+ * @author Simon Jaramillo, December 2026
  */
 package ca.sheridancollege.project;
 

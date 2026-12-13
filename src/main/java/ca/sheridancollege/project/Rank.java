@@ -2,6 +2,7 @@
  * Rank.java
  * the 13 card ranks and how many points each one is worth in blackjack.
  * number cards are worth their number, face cards are worth 10, and an ace starts at 1
+ * @author Simon Jaramillo, December 2026
  */
 package ca.sheridancollege.project;
 

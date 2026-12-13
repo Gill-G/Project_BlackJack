@@ -2,6 +2,7 @@
  * Outcome.java
  * the four ways a hand can end up against the dealer, and how many coins the
  * player gets back for each one.
+ * @author Baldeep Johal, December 2026
  */
 package ca.sheridancollege.project;
 

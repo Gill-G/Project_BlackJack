@@ -1,6 +1,7 @@
 /*
  * BlackjackCardTest.java
  * simple tests for BlackjackCard
+ * @author Simon Jaramillo, December 2026
  */
 package ca.sheridancollege.project;
 

@@ -1,6 +1,7 @@
 /*
  * OutcomeTest.java
  * simple tests for Outcome
+ * @author Baldeep Johal, December 2026
  */
 package ca.sheridancollege.project;
 

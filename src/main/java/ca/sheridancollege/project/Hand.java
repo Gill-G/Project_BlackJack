@@ -3,6 +3,7 @@
  * one hand of cards for a player or the dealer. it works out what the hand is
  * worth, checks for bust and blackjack, and keeps track
  * of the bet on the hand and whether the hand is finished.
+ * @author Baldeep Johal, December 2026
  */
 package ca.sheridancollege.project;
 
