@@ -2,6 +2,8 @@
  * Player.java
  * the base player class from the starter code. every player has a unique name.
  * BlackjackPlayer (the real people) and Dealer (the computer) both extend this.
+ * @author dancye
+ * @author Paul Bonenfant Jan 2020
  */
 package ca.sheridancollege.project;
 
