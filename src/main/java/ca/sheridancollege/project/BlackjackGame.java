@@ -14,6 +14,7 @@ public class BlackjackGame extends Game {
 	public static final int STARTING_COINS = 1000;
 	public static final int MIN_BET = 10;
 	public static final int MAX_PLAYERS = 4;
+	public static final int MAX_HANDS_PER_PLAYER = 2;
 
 	private Dealer dealer;
 
@@ -134,7 +135,7 @@ public class BlackjackGame extends Game {
 		while (!hand.isFinished()) {
 
 			boolean canDouble = hand.canDoubleDown() && player.canAfford(hand.getBet());
-			boolean canSplit = false; // split not implemented(michelle's part)
+			boolean canSplit = canSplit(player, hand);
 			String action = ui.promptAction(canDouble, canSplit);
 			if (action.equals("h")) {
 				hit(hand);
@@ -171,9 +172,45 @@ public class BlackjackGame extends Game {
 		}
 	}
 
+	private boolean canSplit(BlackjackPlayer player, Hand hand) {
+
+    	return hand.canSplit()
+            && player.getHands().size() < MAX_HANDS_PER_PLAYER
+            && player.canAfford(hand.getBet());
+	}
+
 	public void split(BlackjackPlayer player, Hand hand) {
 
-	}
+    // Check if the player can split the hand
+    if (!canSplit(player, hand)) {
+        ui.showMessage("You cannot split this hand.");
+        return;
+    }
+
+    // Take the bet for the new hand
+    player.placeBet(hand.getBet());
+
+    // Create a new hand for the split
+    Hand newHand = new Hand();
+    newHand.setBet(hand.getBet());
+
+    // Move the second card from the original hand to the new hand
+    BlackjackCard secondCard =
+            (BlackjackCard) hand.getCards().remove(1);
+
+    newHand.addCard(secondCard);
+
+    // Add this hand to the players current hand
+    player.getHands().add(newHand);
+
+    // Deal new card to each hand
+    hand.addCard(dealer.dealCard());
+    newHand.addCard(dealer.dealCard());
+
+    // Display the hands
+    ui.displayHand(player.getName(), hand);
+    ui.displayHand(player.getName(), newHand);
+}
 
 	public void resolveRound(List<BlackjackPlayer> roundPlayers) {
 
